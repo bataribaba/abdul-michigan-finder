@@ -1,0 +1,108 @@
+{
+ "category": "prescriptions",
+ "verified_on": "2026-12-07",
+ "verifier": "sonnet",
+ "listings": [
+  {
+   "name": "Medicare Part D Extra Help (Social Security)",
+   "sub": "Medicare drug cost help",
+   "counties": [],
+   "statewide": true,
+   "office_only": false,
+   "address": "",
+   "phone": "(800) 772-1213",
+   "phone_label": "Make an appointment to apply",
+   "website": "https://www.ssa.gov/medicare/part-d-extra-help",
+   "offer": "A federal program that lowers Medicare Part D drug costs such as deductibles and copays for people with limited income and resources. You can apply online or by phone appointment.",
+   "cost": "",
+   "eligibility": "Limited income and resources",
+   "languages": "English, Spanish and other languages by phone",
+   "hours": "Phone: Monday to Friday, 8 a.m. to 7 p.m., in most U.S. time zones",
+   "source": "https://www.ssa.gov/medicare/part-d-extra-help",
+   "level": "confirmed",
+   "help": 2,
+   "notes": "TTY (800) 325-0778. Federal program open to every Michigan resident with Medicare Part D. The page does not state a cost, so cost is left empty."
+  },
+  {
+   "name": "MiRx Card",
+   "sub": "Prescription discount card",
+   "counties": [],
+   "statewide": true,
+   "office_only": false,
+   "address": "",
+   "phone": "(877) 681-7540",
+   "phone_label": "MiRx Hotline",
+   "website": "https://mirx.mihealth.org/",
+   "offer": "A state discount card for prescriptions. It is a discount card, not free medicine: the page says to expect about 20 percent off common drugs, usually between 5 and 25 percent. Over-the-counter drugs are not covered.",
+   "cost": "Free card and free to enroll; the medicine itself is not free",
+   "eligibility": "Michigan resident with no other prescription drug coverage and income at or below the state median income",
+   "languages": "",
+   "hours": "",
+   "source": "https://mirx.mihealth.org/",
+   "level": "confirmed",
+   "help": 2,
+   "notes": "Same number is shown for enrollment, lost cards and prescription help. Michigan median income table is on the page (family of 1: $53,113). Run through the state (copyright State of Michigan on page)."
+  },
+  {
+   "name": "Allegan County Michigan Rx Card",
+   "sub": "County prescription discount card",
+   "counties": [
+    "Allegan"
+   ],
+   "statewide": false,
+   "office_only": false,
+   "address": "",
+   "phone": "(800) 321-6744",
+   "phone_label": "Card ID number line (if you have no phone number)",
+   "website": "https://www.allegancounty.org/health/michigan-rx-card",
+   "offer": "A free printable discount card for prescriptions, offered by the Allegan County health department. It is a discount card, not free medicine.",
+   "cost": "Free card; the medicine itself is not free",
+   "eligibility": "All Allegan County residents; no income or age limits",
+   "languages": "",
+   "hours": "",
+   "source": "https://www.allegancounty.org/health/michigan-rx-card",
+   "level": "confirmed",
+   "help": 2,
+   "notes": "Page text contradicts itself on savings (up to 75% in the intro, average 35% later), so no savings figure is given. The card network is a third party (UNA Rx Card) and the county says it does not endorse it. The page has no general health department phone."
+  },
+  {
+   "name": "Dispensary of Hope at Trinity Health Pharmacy, Roosevelt Park",
+   "sub": "Free medication program",
+   "counties": [
+    "Kent"
+   ],
+   "statewide": false,
+   "office_only": false,
+   "address": "730 Cesar E. Chavez Ave SW, Grand Rapids, MI 49503",
+   "phone": "",
+   "phone_label": "",
+   "website": "https://www.trinityhealthmichigan.org/press-releases/trinity-health-brings-dispensary-hope-grand-rapids-expanding-free-medication-access",
+   "offer": "Free prescription medication for people who qualify, filled at the Trinity Health pharmacy in Grand Rapids. Your provider sends the prescription to this pharmacy, and you confirm you meet the eligibility rules.",
+   "cost": "Free",
+   "eligibility": "Uninsured or no prescription coverage; at or below 300% of federal poverty; not covered by Medicare, Medicaid or VA. Open to anyone, not just Trinity Health patients",
+   "languages": "",
+   "hours": "",
+   "source": "https://www.trinityhealthmichigan.org/press-releases/trinity-health-brings-dispensary-hope-grand-rapids-expanding-free-medication-access",
+   "level": "call",
+   "help": 1,
+   "notes": "Source is a July 1, 2026 Trinity Health press release; no phone for the pharmacy on it (the general Trinity number 1-844-237-3627 is not for this service). The release also mentions a Dispensary of Hope site at the Trinity Health Pharmacy in North Muskegon with no details, so Muskegon is not listed."
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Michigan EGLE household drug take-back locations",
+   "reason": "Drug disposal, not help with medicine costs; off topic.",
+   "url": "https://www.michigan.gov/egle/about/organization/Materials-Management/hazardous-waste/drug-disposal"
+  },
+  {
+   "name": "World Medical Relief, Affordable Prescription Program",
+   "reason": "Not free: official page charges $8.30 handling per prescription plus a shipping fee.",
+   "url": "https://worldmedicalrelief.org/affordable-prescriptions"
+  },
+  {
+   "name": "Medicine Assistance Tool (PhRMA)",
+   "reason": "Could not read official page: site timed out in the browser and with curl.",
+   "url": "https://www.medicineassistancetool.org"
+  }
+ ]
+}

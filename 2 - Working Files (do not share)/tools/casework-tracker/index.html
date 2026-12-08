@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Casework Tracker (demo, sample data)</title>
+<style>
+  body { font-family: Georgia, "Times New Roman", serif; margin: 0; color: #111; background: #fff; }
+  header { padding: 16px 24px; border-bottom: 2px solid #111; display: flex; flex-wrap: wrap; gap: 12px; align-items: baseline; justify-content: space-between; }
+  h1 { font-size: 22px; margin: 0; }
+  .banner { background: #f2f2f2; padding: 8px 24px; font-size: 14px; }
+  .controls { padding: 12px 24px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .controls label { font-size: 14px; display: flex; flex-direction: column; gap: 4px; }
+  input, select { font: inherit; padding: 6px 8px; border: 1px solid #111; border-radius: 0; min-width: 160px; }
+  .summary { padding: 0 24px 8px; font-size: 14px; }
+  table { width: calc(100% - 48px); margin: 0 24px 24px; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #bbb; vertical-align: top; }
+  th { border-bottom: 2px solid #111; }
+  tr.overdue td.days { font-weight: bold; }
+  .tag { display: inline-block; padding: 2px 6px; border: 1px solid #111; font-size: 12px; }
+  .empty { padding: 24px; font-size: 15px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Casework Tracker</h1>
+  <span>Demo with sample data only</span>
+</header>
+<div class="banner">Sample entries are invented. No real constituent information is shown or stored. Concept by Shayan Faraz as a volunteer work sample. Not affiliated with or endorsed by any campaign or office.</div>
+
+<div class="controls">
+  <label>Search<input id="q" type="search" placeholder="Case ID, topic or notes"></label>
+  <label>Agency
+    <select id="agency"><option value="">All agencies</option></select>
+  </label>
+  <label>Status
+    <select id="status">
+      <option value="">All statuses</option>
+      <option>New</option>
+      <option>Waiting on agency</option>
+      <option>Waiting on constituent</option>
+      <option>Resolved</option>
+    </select>
+  </label>
+  <label>Overdue after (days)
+    <input id="overdue" type="number" min="1" value="14">
+  </label>
+</div>
+
+<div class="summary" id="summary"></div>
+<div id="list"></div>
+
+<script>
+(function () {
+  // SAMPLE DATA ONLY. Every case, name and number here is invented for the demo.
+  // Never put real constituent information in this page.
+  var cases = [
+    { id: "C-1001", opened: "2026-12-01", agency: "VA", topic: "Disability claim status", status: "Waiting on agency", owner: "Caseworker A", updated: "2026-12-04", notes: "Sample entry. Privacy release on file: no (demo)." },
+    { id: "C-1002", opened: "2026-11-18", agency: "Medicare", topic: "Denied claim appeal", status: "Waiting on constituent", owner: "Caseworker B", updated: "2026-11-28", notes: "Sample entry. Asked for denial letter." },
+    { id: "C-1003", opened: "2026-12-05", agency: "SSA", topic: "Delayed benefit payment", status: "New", owner: "", updated: "2026-12-05", notes: "Sample entry." },
+    { id: "C-1004", opened: "2026-10-22", agency: "USCIS", topic: "Green card case inquiry", status: "Waiting on agency", owner: "Caseworker A", updated: "2026-11-10", notes: "Sample entry. Congressional inquiry sent." },
+    { id: "C-1005", opened: "2026-11-02", agency: "Education", topic: "Student loan repayment", status: "Resolved", owner: "Caseworker C", updated: "2026-11-30", notes: "Sample entry. Closed after agency reply." },
+    { id: "C-1006", opened: "2026-12-06", agency: "VA", topic: "Health care enrollment", status: "New", owner: "", updated: "2026-12-06", notes: "Sample entry." }
+  ];
+  var today = new Date("2026-12-07T00:00:00"); // fixed demo date; change to new Date() in use
+  var el = function (id) { return document.getElementById(id); };
+
+  var agencies = Array.from(new Set(cases.map(function (c) { return c.agency; }))).sort();
+  agencies.forEach(function (a) {
+    var o = document.createElement("option");
+    o.value = a; o.textContent = a;
+    el("agency").appendChild(o);
+  });
+
+  function daysSince(iso) {
+    var d = new Date(iso + "T00:00:00");
+    return Math.floor((today - d) / 86400000);
+  }
+
+  function render() {
+    var q = el("q").value.trim().toLowerCase();
+    var agency = el("agency").value;
+    var status = el("status").value;
+    var limit = parseInt(el("overdue").value, 10) || 14;
+
+    var rows = cases.filter(function (c) {
+      if (agency && c.agency !== agency) return false;
+      if (status && c.status !== status) return false;
+      if (q) {
+        var hay = (c.id + " " + c.topic + " " + c.notes + " " + c.agency).toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+
+    var open = rows.filter(function (c) { return c.status !== "Resolved"; });
+    var overdue = open.filter(function (c) { return daysSince(c.opened) > limit; });
+    el("summary").textContent = rows.length + " cases shown. " + open.length + " open. " + overdue.length + " open for more than " + limit + " days.";
+
+    var list = el("list");
+    list.innerHTML = "";
+    if (!rows.length) {
+      list.innerHTML = '<div class="empty">No cases match these filters.</div>';
+      return;
+    }
+    var table = document.createElement("table");
+    table.innerHTML = "<thead><tr><th>Case</th><th>Agency</th><th>Topic</th><th>Status</th><th>Owner</th><th>Days open</th><th>Last update</th><th>Notes</th></tr></thead>";
+    var tbody = document.createElement("tbody");
+    rows.forEach(function (c) {
+      var tr = document.createElement("tr");
+      var days = daysSince(c.opened);
+      var isOverdue = c.status !== "Resolved" && days > limit;
+      if (isOverdue) tr.className = "overdue";
+      var cells = [c.id, c.agency, c.topic, c.status, c.owner || "Unassigned", days, c.updated, c.notes];
+      cells.forEach(function (v, i) {
+        var td = document.createElement("td");
+        if (i === 3) {
+          var span = document.createElement("span");
+          span.className = "tag";
+          span.textContent = v;
+          td.appendChild(span);
+        } else {
+          td.textContent = String(v);
+          if (i === 5) td.className = "days";
+        }
+        tr.appendChild(td);
+      });
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    list.appendChild(table);
+  }
+
+  ["q", "agency", "status", "overdue"].forEach(function (id) {
+    el(id).addEventListener("input", render);
+    el(id).addEventListener("change", render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>

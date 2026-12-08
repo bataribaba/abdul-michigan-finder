@@ -1,0 +1,49 @@
+{
+  "category": "womens-lgbtq-health",
+  "researched_on": "2026-12-07",
+  "candidates": [
+    {
+      "name": "Michigan WIC (Women, Infants & Children)",
+      "subcategory": "Nutrition and breastfeeding program for women and children",
+      "counties": [],
+      "statewide": true,
+      "address": "",
+      "phone": "1-800-225-5942",
+      "phone_label": "helpline",
+      "website": "https://www.michigan.gov/mdhhs/assistance-programs/wic",
+      "offer": "Michigan's Women, Infants & Children program, providing supplemental nutrition, breastfeeding information, and other resources for healthy mothers & babies.",
+      "cost": "",
+      "eligibility": "",
+      "languages": "",
+      "hours": "",
+      "source": "https://www.michigan.gov/mdhhs/inside-mdhhs/hotlines",
+      "source_counties": "https://www.michigan.gov/mdhhs/assistance-programs/wic/local-wic-agencies",
+      "status": "read on official page",
+      "notes": "Phone 1-800-225-5942 is listed on the MDHHS hotlines page as 'WIC - Women, Infants & Children'. The WIC pages read (welcome, local WIC agencies, eligibility) carry no phone number, so the hotlines page is the source for the phone. Statewide program; local agencies are on the 'Local WIC Agencies' page, which was read for phones only and not checked for a county list, so counties are left empty."
+    },
+    {
+      "name": "The Trevor Project",
+      "subcategory": "LGBTQ+ youth crisis line (call, text, chat)",
+      "counties": [],
+      "statewide": true,
+      "address": "",
+      "phone": "1-866-488-7386",
+      "phone_label": "helpline (call; text and chat also offered)",
+      "website": "https://www.thetrevorproject.org/get-help/",
+      "offer": "Our trained counselors understand the challenges LGBTQ+ young people face and are available for support 24/7, 365 days a year, from anywhere in the U.S. via text, chat, or phone.",
+      "cost": "Free (page says 100% free)",
+      "eligibility": "",
+      "languages": "",
+      "hours": "24/7",
+      "source": "https://www.thetrevorproject.org/get-help/",
+      "source_counties": "https://www.thetrevorproject.org/get-help/",
+      "status": "read on official page",
+      "notes": "National service that takes calls from anywhere in the U.S., so statewide is set because it covers Michigan. The age range served was not read on this page, so eligibility is empty. Deaf and hard of hearing TTY number on the page is 1-866-803-3699, not recorded as the main line."
+    }
+  ],
+  "rejected": [
+    { "name": "Trans Lifeline", "reason": "could not find phone number on the official page read: translifeline.org text did not show a helpline number in this pass" },
+    { "name": "Title X county-by-county agency list (MDHHS)", "reason": "duplicate of existing rejection: MDHHS family planning page links only to a map widget and the federal locator" },
+    { "name": "Grand Rapids Pride Center; Affirmations; Ruth Ellis Center; MDHHS Title X locator; Michigan Family Planning Program", "reason": "already in womens-lgbtq-health.json; not repeated here. Existing entries still lack some fields (Pride Center address and phone; Ruth Ellis offer; Affirmations address and phone) that this pass did not re-read" }
+  ]
+}

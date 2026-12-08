@@ -1,0 +1,10 @@
+{
+  "Veterans": ["veteran", "VA "],
+  "Medicare and health": ["medicare", "medicaid", "prescription", "drug price", "health care"],
+  "Social Security": ["social security"],
+  "Housing": ["housing", "homeless"],
+  "Utilities and water": ["lead service", "drinking water", "utility", "energy"],
+  "Immigration": ["immigration", "citizenship", "asylum"],
+  "Money out of politics": ["campaign finance", "lobbying", "dark money"],
+  "Voting access": ["voting", "voter", "election"]
+}

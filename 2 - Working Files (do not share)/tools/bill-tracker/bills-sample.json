@@ -1,0 +1,5 @@
+[
+  {"type": "HR", "number": "0000", "title": "SAMPLE ONLY. Veterans Health Care Access Act (invented for offline test)", "latestAction": {"text": "Referred to committee (sample)", "actionDate": "2026-12-01"}, "url": ""},
+  {"type": "S", "number": "0000", "title": "SAMPLE ONLY. Prescription Drug Price Transparency Act (invented for offline test)", "latestAction": {"text": "Introduced (sample)", "actionDate": "2026-11-20"}, "url": ""},
+  {"type": "HR", "number": "0001", "title": "SAMPLE ONLY. Unrelated Tax Credit Modernization Act (invented for offline test)", "latestAction": {"text": "Introduced (sample)", "actionDate": "2026-11-25"}, "url": ""}
+]
