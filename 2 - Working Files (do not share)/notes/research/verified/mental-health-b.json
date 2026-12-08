@@ -68,7 +68,7 @@
    "source": "https://mccmh.net/",
    "level": "confirmed",
    "help": 1,
-   "notes": "Crisis page: MCCMH Crisis Line (586) 307-9100 available 24 hours a day, 7 days a week, free and confidential. Non-emergency access line (855) 996-2264 toll free or (586) 948-0222, 8 a.m. to 8 p.m. weekdays; the cmham.org number matches that access line. Translation services are available per the site."
+   "notes": "Crisis page: MCCMH Crisis Line (586) 307-9100 available 24 hours a day, 7 days a week, free and confidential. Non-emergency access line (855) 996-2264 toll free or (586) 948-0222, 8 a.m. to 8 p.m. weekdays; the cmham.org number matches that access line. Translation services are available per the site. Recheck 2026-12-08: site footer shows 19800 Hall Rd., 48038; a hidden header block shows 22550 Hall Rd., 48036. Visible footer used."
   },
   {
    "name": "Monroe Community Mental Health Authority",
@@ -99,12 +99,12 @@
     "Montcalm"
    ],
    "statewide": false,
-   "office_only": false,
+   "office_only": true,
    "address": "611 N. State St., Stanton, MI 48888",
    "phone": "(800) 377-0974",
    "phone_label": "24-hour crisis line",
    "website": "https://montcalmcare.net/",
-   "offer": "Mental health and substance use services for Montcalm County, with a 24-hour crisis line and an Access Now line for starting services.",
+   "offer": "Mental health and substance use services based in Stanton, with a 24-hour crisis line and an Access Now line for starting services.",
    "cost": "",
    "eligibility": "",
    "languages": "",
@@ -112,7 +112,7 @@
    "source": "https://montcalmcare.net/",
    "level": "confirmed",
    "help": 1,
-   "notes": "Footer lists 24 Hour Crisis Line (800) 377-0974 and Suicide & Crisis Lifeline call or text 988. Access Now line: 989-831-7520 or 800-377-0974 (matches cmham.org). Site also lists an office at 108 N. Lafayette St., Greenville."
+   "notes": "Footer lists 24 Hour Crisis Line (800) 377-0974 and Suicide & Crisis Lifeline call or text 988. Access Now line: 989-831-7520 or 800-377-0974 (matches cmham.org). Site also lists an office at 108 N. Lafayette St., Greenville. Recheck 2026-12-08: site text states no service area, only the Stanton address (Montcalm County), so office_only set true."
   },
   {
    "name": "Network180",
@@ -251,15 +251,15 @@
    "phone": "(800) 750-0522",
    "phone_label": "24-hour crisis line",
    "website": "https://nbhs.org/",
-   "offer": "Behavioral health services for adults in Dickinson, Iron and Menominee counties, with 24-hour crisis intervention and emergency psychiatric services.",
+   "offer": "Behavioral health services in Dickinson, Iron and Menominee counties, with 24-hour crisis intervention and emergency psychiatric services.",
    "cost": "",
-   "eligibility": "Adults living in Dickinson, Iron and Menominee counties",
+   "eligibility": "",
    "languages": "",
    "hours": "Phone line open 24 hours a day, 7 days a week",
    "source": "https://nbhs.org/",
    "level": "confirmed",
    "help": 1,
-   "notes": "Home page: 24-Hour Crisis Hotline (800) 750-0522, also the Access Services number. Local lines: Dickinson 906-774-0522, Menominee 906-863-7841, Iron 906-265-5126. The cmham.org number is the Dickinson line. No street address appeared in the pages read, so the address is left empty (cmham.org gives 715 Pyle Dr., Kingsford)."
+   "notes": "Home page: 24-Hour Crisis Hotline (800) 750-0522, also the Access Services number. Local lines: Dickinson 906-774-0522, Menominee 906-863-7841, Iron 906-265-5126. The cmham.org number is the Dickinson line. No street address appeared in the pages read, so the address is left empty (cmham.org gives 715 Pyle Dr., Kingsford). Recheck 2026-12-08: eligibility 'adults' removed; home page says services for individuals of all ages in the Upper Peninsula and names the three counties."
   },
   {
    "name": "Oakland Community Health Network",
@@ -342,7 +342,7 @@
    "phone": "(517) 278-2129",
    "phone_label": "Intake line",
    "website": "https://www.pinesbhs.org/",
-   "offer": "Mental health and substance use services for children, teens and adults in Branch County, with walk-in intake and a 24-hour mobile crisis team.",
+   "offer": "Mental health and substance use services for children, teens and adults in Branch County, with walk-in intake and a 24-hour mobile crisis team. The after-hours crisis line is 888-725-7534, or call or text 988.",
    "cost": "Services available regardless of residence or ability to pay (per site)",
    "eligibility": "",
    "languages": "",
@@ -350,7 +350,7 @@
    "source": "https://www.pinesbhs.org/",
    "level": "confirmed",
    "help": 1,
-   "notes": "Site: to begin services call 517-278-2129 or walk in for intake; a mobile crisis team is available 24/7 anywhere in Branch County; after-hours crisis 888-725-7534 or 988; customer services 866-877-4636. The 24-hour status of the 517 number is not stated, so only the after-hours crisis line above is shown as 24-hour."
+   "notes": "Site: to begin services call 517-278-2129 or walk in for intake; a mobile crisis team is available 24/7 anywhere in Branch County; after-hours crisis 888-725-7534 or 988; customer services 866-877-4636. The 24-hour status of the 517 number is not stated, so only the after-hours crisis line above is shown as 24-hour. Recheck 2026-12-08: home page says after-hours crisis: 888.725.7534 or 988 Call, Text, or Chat (also listed as a phone in the footer); added to offer. Main phone left as the intake line 517-278-2129."
   },
   {
    "name": "Pivotal",
@@ -558,7 +558,7 @@
    ],
    "statewide": false,
    "office_only": false,
-   "address": "555 Towner St., Ypsilanti, MI 48198",
+   "address": "",
    "phone": "(734) 544-3050",
    "phone_label": "24/7 line for crisis, referrals and appointments",
    "website": "https://www.washtenaw.org/community-mental-health",
@@ -567,10 +567,10 @@
    "eligibility": "",
    "languages": "",
    "hours": "Phone line open 24 hours a day, 7 days a week",
-   "source": "https://www.washtenaw.org/community-mental-health",
-   "level": "confirmed",
+   "source": "https://www.washtenaw.org/need-crisis-support",
+   "level": "call",
    "help": 1,
-   "notes": "Page banner: Call for 24/7 mental health or substance use support, 734-544-3050; contact block also lists 734-544-3050. The cmham.org number (734) 544-3071 is not on the county page. This is a county department."
+   "notes": "Page banner: Call for 24/7 mental health or substance use support, 734-544-3050; contact block also lists 734-544-3050. The cmham.org number (734) 544-3071 is not on the county page. This is a county department. Recheck 2026-12-08: need-crisis-support page says 24/7 phone and mobile crisis services are open to any Washtenaw County resident at 734-544-3050 (phone confirmed). Street address 555 Towner St was not found on any county page read, so address left empty and level set to call."
   },
   {
    "name": "Wellvance",
@@ -643,5 +643,6 @@
    "notes": "Header: 24 Hour Crisis Hotline (269) 445-2451 or 1-800-323-0335; this is also the main line. Site refers to Cass County and gives the Cassopolis address; no explicit service-area statement, so the county is the office county."
   }
  ],
- "dropped": []
+ "dropped": [],
+ "rechecked_on": "2026-12-08"
 }

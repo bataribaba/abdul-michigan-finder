@@ -1,5 +1,8 @@
 /* Michigan Help Finder
    Brand values read from abdulforsenate.com on 2026-12-07 (see source/brand/BRAND-NOTES.md).
+   Every colour below is a brand-kit value (or a transparency of one), plus white. No other colours.
+   Brand fonts (kensington, halyard-text) are listed first and used if installed; they are licensed to the
+   campaign through Adobe Fonts, so they are not served here.
    Fonts: Antonio (heading stand-in for kensington) and Archivo (body stand-in for halyard-text), both SIL OFL, self-hosted. */
 
 @font-face { font-family: "Antonio"; src: url("../fonts/antonio-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
@@ -19,22 +22,26 @@
   --red: #d21214;
   --black: #030510;
 
-  /* map stage (darker navy family, derived from --navy) */
-  --stage: #0b1238;
-  --stage-2: #0f1846;
-  --stage-line: #26346f;
-  --water: #0b1238;
-  --land-neighbor: #17214f;
+  --deep: #132c45;
+
+  /* map stage: brand navies only */
+  --stage: var(--navy);
+  --stage-2: var(--deep);
+  --stage-line: var(--navy-logo);
+  --water: var(--navy);
+  --land-neighbor: var(--deep);
+  --on-dark: var(--sky);
+  --on-dark-soft: rgba(214, 243, 255, .78);
 
   /* text */
-  --ink: #0e1430;
-  --ink-soft: #3d4466;
-  --line: #e2d6c8;
-  --ok: #17694a;
-  --warn: #7f5300;
+  --ink: var(--black);
+  --ink-soft: var(--navy-logo);
+  --line: rgba(18, 28, 80, .16);
+  --ok: var(--blue);
+  --warn: var(--red);
 
-  --display: "Antonio", "Arial Narrow", "Helvetica Neue Condensed", sans-serif-condensed, sans-serif;
-  --body: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --display: "kensington", "Antonio", "Arial Narrow", "Helvetica Neue Condensed", sans-serif-condensed, sans-serif;
+  --body: "halyard-text", "Archivo", "Helvetica Neue", Arial, sans-serif;
   --body-ar: "Geeza Pro", "Segoe UI", "Noto Sans Arabic", Tahoma, Arial, sans-serif;
 
   --r: 6px;
@@ -66,7 +73,7 @@ a:hover { color: var(--navy); }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* notice strip */
-.preview-banner { background: #d21214; color: #fff; font-weight: 700; font-size: 15px; text-align: center; padding: 8px 16px; }
+.preview-banner { background: var(--red); color: #fff; font-weight: 700; font-size: 15px; text-align: center; padding: 8px 16px; }
 .notice { background: var(--navy); color: var(--eggshell); font-size: 14px; }
 .notice .wrap { padding-top: var(--s2); padding-bottom: var(--s2); }
 
@@ -87,18 +94,18 @@ a:hover { color: var(--navy); }
 .stage { background: var(--stage); color: #fff; position: relative; overflow: hidden; }
 .stage .wrap { padding-top: var(--s6); padding-bottom: var(--s6); }
 .stage h1 { font-family: var(--display); font-weight: 700; font-size: clamp(40px, 6vw, 72px); line-height: .98; margin: 0 0 var(--s3); text-transform: uppercase; letter-spacing: .005em; }
-.stage .lede { max-width: 640px; margin: 0 0 var(--s5); color: #dfe6ff; font-size: 19px; }
+.stage .lede { max-width: 640px; margin: 0 0 var(--s5); color: var(--on-dark); font-size: 19px; }
 .stage-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr); gap: var(--s5); align-items: start; }
 
 .cat-tabs { display: flex; flex-wrap: wrap; gap: var(--s2); margin-bottom: var(--s3); }
-.cat-tab { font: inherit; font-size: 15px; font-weight: 700; color: #dfe6ff; background: transparent; border: 1px solid var(--stage-line); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
-.cat-tab:hover { border-color: #8fa6ff; color: #fff; }
+.cat-tab { font: inherit; font-size: 15px; font-weight: 700; color: var(--on-dark); background: transparent; border: 1px solid var(--stage-line); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.cat-tab:hover { border-color: var(--blue-soft); color: #fff; }
 .cat-tab[aria-pressed="true"] { background: #fff; color: var(--navy); border-color: #fff; }
 
 .map-box { position: relative; background: var(--water); border: 1px solid var(--stage-line); border-radius: var(--r); aspect-ratio: 1 / 1.02; touch-action: none; user-select: none; -webkit-user-select: none; }
 .map-box svg { display: block; width: 100%; height: 100%; cursor: grab; }
 .map-box svg.dragging { cursor: grabbing; }
-.map-box .neighbor { fill: var(--land-neighbor); stroke: #223069; stroke-width: .6; vector-effect: non-scaling-stroke; }
+.map-box .neighbor { fill: var(--land-neighbor); stroke: var(--navy-logo); stroke-width: .6; vector-effect: non-scaling-stroke; }
 .map-box .county { stroke: var(--stage); stroke-width: .8; vector-effect: non-scaling-stroke; cursor: pointer; transition: fill .45s ease, opacity .45s ease; }
 .map-box .county:hover { stroke: #fff; stroke-width: 1.6; }
 .map-box .county.selected { stroke: #fff; stroke-width: 2.6; }
@@ -109,21 +116,21 @@ a:hover { color: var(--navy); }
 .map-ctrl { position: absolute; top: var(--s3); left: var(--s3); display: flex; flex-direction: column; gap: var(--s2); z-index: 2; }
 .map-ctrl button { width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; color: var(--navy); font: 700 20px/1 var(--body); cursor: pointer; display: grid; place-items: center; }
 .map-ctrl button:hover { background: var(--sky); }
-.map-legend { position: absolute; left: var(--s3); bottom: var(--s3); background: rgba(11, 18, 56, .9); padding: var(--s2) var(--s3); border-radius: var(--r); font-size: 13px; color: #dfe6ff; z-index: 2; }
+.map-legend { position: absolute; left: var(--s3); bottom: var(--s3); background: rgba(18, 28, 80, .92); padding: var(--s2) var(--s3); border-radius: var(--r); font-size: 13px; color: var(--on-dark); z-index: 2; }
 .map-legend strong { display: block; color: #fff; text-transform: uppercase; font-size: 12px; letter-spacing: .06em; margin-bottom: 4px; }
 .legend-scale { display: flex; gap: 2px; margin: 4px 0 2px; }
 .legend-scale span { width: 26px; height: 12px; display: block; }
 .legend-ends { display: flex; justify-content: space-between; }
 .map-tip { position: absolute; pointer-events: none; background: #fff; color: var(--navy); font-size: 14px; font-weight: 700; padding: 6px 10px; border-radius: var(--r); white-space: nowrap; transform: translate(-50%, calc(-100% - 12px)); z-index: 3; display: none; }
 .map-tip span { display: block; font-weight: 400; color: var(--ink-soft); }
-.map-hint { font-size: 14px; color: #b9c4ee; margin: var(--s2) 0 0; }
+.map-hint { font-size: 14px; color: var(--on-dark-soft); margin: var(--s2) 0 0; }
 
 .county-card { background: var(--stage-2); border: 1px solid var(--stage-line); border-radius: var(--r); padding: var(--s5); }
-.county-card .back { font: inherit; font-size: 15px; background: none; border: 0; color: #b9c4ee; padding: 0; cursor: pointer; margin-bottom: var(--s2); }
+.county-card .back { font: inherit; font-size: 15px; background: none; border: 0; color: var(--on-dark-soft); padding: 0; cursor: pointer; margin-bottom: var(--s2); }
 .county-card .back:hover { color: #fff; text-decoration: underline; }
 .county-card h2 { font-family: var(--display); font-weight: 700; font-size: 40px; line-height: 1; margin: 0 0 var(--s2); text-transform: uppercase; }
-.county-card .sub { color: #dfe6ff; margin: 0 0 var(--s4); font-size: 16px; }
-.county-pick label { display: block; font-size: 14px; font-weight: 700; color: #dfe6ff; margin-bottom: 4px; }
+.county-card .sub { color: var(--on-dark); margin: 0 0 var(--s4); font-size: 16px; }
+.county-pick label { display: block; font-size: 14px; font-weight: 700; color: var(--on-dark); margin-bottom: 4px; }
 .county-pick select { width: 100%; font: inherit; font-size: 17px; padding: 10px 12px; border-radius: var(--r); border: 1px solid var(--stage-line); background: var(--stage); color: #fff; }
 .bars { list-style: none; margin: var(--s4) 0; padding: 0; border-top: 1px solid var(--stage-line); }
 .bars li { border-bottom: 1px solid var(--stage-line); }
@@ -131,11 +138,11 @@ a:hover { color: var(--navy); }
 .bars button:focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
 .bars .bar-label { position: relative; z-index: 1; font-weight: 700; font-size: 16px; }
 .bars .bar-num { position: relative; z-index: 1; font-family: var(--display); font-size: 22px; }
-.bars .bar-fill { position: absolute; left: 0; top: 4px; bottom: 4px; background: var(--blue); border-left: 4px solid #8fb0ff; transform-origin: left; transition: width .5s ease; }
+.bars .bar-fill { position: absolute; left: 0; top: 4px; bottom: 4px; background: var(--blue); border-left: 4px solid var(--blue-soft); transform-origin: left; transition: width .5s ease; }
 .bars button:hover .bar-label { text-decoration: underline; }
 .card-cta { display: inline-block; background: #fff; color: var(--navy); font-weight: 700; text-decoration: none; padding: 12px 18px; border-radius: var(--r); }
 .card-cta:hover { background: var(--sky); color: var(--navy); }
-.card-note { font-size: 14px; color: #b9c4ee; margin: var(--s3) 0 0; }
+.card-note { font-size: 14px; color: var(--on-dark-soft); margin: var(--s3) 0 0; }
 
 /* crisis strip */
 .crisis { background: var(--sand); border-bottom: 1px solid var(--line); }

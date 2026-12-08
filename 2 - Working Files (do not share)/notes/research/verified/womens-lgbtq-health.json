@@ -81,7 +81,7 @@
    "source": "https://www.michigan.gov/mdhhs/inside-mdhhs/hotlines",
    "level": "confirmed",
    "help": 2,
-   "notes": "Phone read on the MDHHS hotlines page; the WIC page itself shows no phone. Eligibility and cost not read on the pages fetched."
+   "notes": "Phone read on the MDHHS hotlines page, which lists \"WIC - Women, Infants & Children 1-800-225-5942\"; the WIC page itself shows no phone. Eligibility and cost not read."
   },
   {
    "name": "Corktown Health",
@@ -100,7 +100,7 @@
    "cost": "",
    "eligibility": "",
    "languages": "",
-   "hours": "Hazel Park site Mon to Fri 8:30 AM to 5:00 PM",
+   "hours": "Mon to Fri 8:30 AM to 5:00 PM",
    "source": "https://corktownhealth.org/",
    "level": "confirmed",
    "help": 1,
@@ -140,15 +140,15 @@
    "phone": "(616) 458-3511",
    "phone_label": "Main line",
    "website": "https://grpride.org/",
-   "offer": "Support groups, drop-in health services, referrals to affirming providers and short-term counseling with a staff therapist. Free one-session letters for gender affirming care are offered.",
+   "offer": "Support groups, drop-in health services and a Health Equity Program for LGBTQ+ people in Grand Rapids.",
    "cost": "",
    "eligibility": "",
    "languages": "",
    "hours": "",
    "source": "https://grpride.org/programs/health-equity-program/",
-   "level": "confirmed",
+   "level": "call",
    "help": 1,
-   "notes": "The Therapy Assistance Program is paused from May 25 until further notice because funding ran out; the page says referrals, the letter program and short-term counseling continue (ext. 105). No service area stated; counties set from office address."
+   "notes": "Therapy Assistance Program reported paused by stage 1; page not fully readable (bot check), so no therapy, counseling or letters are offered. Phone (616) 458-3511 read under Let's Connect. Counties from office address. Call to confirm services."
   },
   {
    "name": "Affirmations LGBTQ+ Community Center",
@@ -250,7 +250,7 @@
    "source": "https://www.thetrevorproject.org/get-help/",
    "level": "confirmed",
    "help": 3,
-   "notes": "Page says confidential and 100% free. TTY: 1-866-803-3699."
+   "notes": "Page: \"from anywhere in the U.S\" by text, chat or phone, 24/7/365, nationwide, 100% free and confidential. TTY: 1-866-803-3699."
   },
   {
    "name": "Trans Lifeline",
@@ -266,11 +266,11 @@
    "cost": "",
    "eligibility": "",
    "languages": "",
-   "hours": "",
+   "hours": "Hotline paused Tuesday Dec 8 to Friday Dec 11, 2026. Regular hours resume Monday Dec 14.",
    "source": "https://translifeline.org/",
    "level": "confirmed",
    "help": 3,
-   "notes": "Page says the hotline is paused from Tuesday Dec 8 to Friday Dec 11 and resumes Monday Dec 14. After that it should be taking calls again. Cost and hours not read."
+   "notes": "Home page: hotline paused Tue Dec 8 to Fri Dec 11 for an org retreat, regular hours resume Mon Dec 14. Phone (877) 565-8860 shown as USA. Remove the pause text from hours after Dec 14."
   }
  ],
  "dropped": [
@@ -289,5 +289,6 @@
    "reason": "Page says current services are evolving and shows no health service; only a phone and Ann Arbor ZIP, no street address.",
    "url": "https://www.jimtoycenter.org/"
   }
- ]
+ ],
+ "rechecked_on": "2026-12-08"
 }

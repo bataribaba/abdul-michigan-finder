@@ -21,27 +21,7 @@
    "source": "https://988lifeline.org/",
    "level": "confirmed",
    "help": 3,
-   "notes": "Page text: 'Call, text, or chat with a 988 Lifeline counselor'. Digits confirmed: 988. Free and confidential per page."
-  },
-  {
-   "name": "Michigan Crisis and Access Line (MiCAL)",
-   "sub": "Statewide crisis line",
-   "counties": [],
-   "statewide": true,
-   "office_only": false,
-   "address": "",
-   "phone": "988",
-   "phone_label": "Call or text",
-   "website": "https://mical.michigan.gov/s/",
-   "offer": "Michigan's central crisis line, which answers 988 calls from across the state. A person can call or text 988 to reach a crisis counselor.",
-   "cost": "Free",
-   "eligibility": "",
-   "languages": "",
-   "hours": "24/7",
-   "source": "https://mical.michigan.gov/s/",
-   "level": "confirmed",
-   "help": 3,
-   "notes": "No separate MiCAL number exists. mical.michigan.gov: 'call or text 988 ... Free, confidential, and available 24/7. Currently serving all Michiganders.' MDHHS page (michigan.gov/mdhhs/keep-mi-healthy/mentalhealth/crisis-and-access-line) agrees: call or text 988. Same number as the 988 entry; MiCAL answers 988 for most of Michigan, with three regional centers covering seven counties (MiCAL is backup there). Consider merging with the 988 entry. The MiCAL site also hosts a Michigan Peer Warmline (not checked)."
+   "notes": "Page text: 'Call, text, or chat with a 988 Lifeline counselor'. Digits confirmed: 988. Free and confidential per page. 988 is how Michigan's crisis line (MiCAL) is reached: both mical.michigan.gov and the MDHHS crisis and access line page say to call or text 988. MiCAL is not listed separately."
   },
   {
    "name": "Crisis Text Line",
@@ -74,14 +54,14 @@
    "phone_label": "Call",
    "website": "https://www.veteranscrisisline.net/",
    "offer": "Confidential crisis support for Veterans and the people close to them by phone, text or online chat. VA benefits or VA health care enrollment is not required.",
-   "cost": "",
+   "cost": "Free",
    "eligibility": "Veterans and their loved ones; enrollment in VA benefits or health care not required",
    "languages": "",
    "hours": "24/7",
    "source": "https://www.veteranscrisisline.net/",
    "level": "confirmed",
    "help": 3,
-   "notes": "Page text: 'Dial 988 then Press 1 or Text 838255', plus online chat. Cost not stated on the page, left empty."
+   "notes": "Page text: 'Dial 988 then Press 1 or Text 838255', plus online chat. Page says the call is free and confidential."
   },
   {
    "name": "The Trevor Project",
@@ -113,15 +93,15 @@
    "phone": "(877) 565-8860",
    "phone_label": "Hotline",
    "website": "https://translifeline.org/",
-   "offer": "Peer support phone line staffed by and for trans people.",
+   "offer": "Peer support phone line staffed by and for trans people. The hotline is paused until Monday Dec 14, 2026.",
    "cost": "",
    "eligibility": "Run by and for trans people",
    "languages": "",
-   "hours": "",
+   "hours": "Hotline paused Tuesday Dec 8 to Friday Dec 11, 2026. Regular hours resume Monday Dec 14.",
    "source": "https://translifeline.org/",
    "level": "confirmed",
    "help": 3,
-   "notes": "DATED PAUSE: page banner says 'Our hotline services will be on pause from Tuesday, Dec. 8th to Friday, Dec 11th for an Offline Org Retreat. We will be resuming our regular hours starting back up on Monday, Dec. 14th.' Short dated window, so kept. Digits on page: USA (877) 565-8860. Hours and cost not stated. Orchestrator: consider a pause note or suppressing the entry for Dec 8 to 11."
+   "notes": "PAUSE NOTE, REMOVE AFTER DEC 14 2026: page banner (re-read 2026-12-08) says 'Our hotline services will be on pause from Tuesday, Dec. 8th to Friday, Dec 11th for an Offline Org Retreat. We will be resuming our regular hours starting back up on Monday, Dec. 14th.' Digits on page: USA (877) 565-8860. Regular hours and cost not stated on the page."
   },
   {
    "name": "NAMI HelpLine",
@@ -138,7 +118,7 @@
    "eligibility": "",
    "languages": "",
    "hours": "Monday to Friday, 10:00 AM to 10:00 PM ET; closed on federal holidays",
-   "source": "https://www.nami.org/help",
+   "source": "https://www.nami.org/support-education/nami-helpline/",
    "level": "confirmed",
    "help": 3,
    "notes": "Page prints 1-800-950-NAMI (6264) and 'text NAMI to 62640'. Describes itself as 'a free, confidential nationwide service'. Not a crisis line; page says in a crisis call or text 988. Also reads: NAMI HelpLine page https://www.nami.org/support-education/nami-helpline/."
@@ -198,7 +178,7 @@
    "phone": "1-800-327-4693",
    "phone_label": "Emergency and crisis line",
    "website": "https://babha.org/",
-   "offer": "Local public mental health agency for Arenac, Bay Counties. A person can call the 24-hour crisis line for urgent help or ask how to start services.",
+   "offer": "Local public mental health agency for Arenac and Bay Counties. A person can call the 24-hour crisis line for urgent help or ask how to start services.",
    "cost": "",
    "eligibility": "",
    "languages": "",
@@ -243,15 +223,15 @@
    "phone": "1-877-398-2013",
    "phone_label": "Info and 24-hour crisis hotline",
    "website": "https://www.centrawellness.org/",
-   "offer": "Local public mental health agency for Benzie, Manistee Counties. A person can call the 24-hour crisis line for urgent help or ask how to start services.",
+   "offer": "Local public mental health agency for Benzie and Manistee Counties. A person can call the 24-hour crisis line for urgent help or ask how to start services.",
    "cost": "",
    "eligibility": "",
    "languages": "",
    "hours": "Offices open Monday to Friday 8:00 am to 5:00 pm; crisis hotline 24 hours",
-   "source": "https://www.centrawellness.org/contact",
-   "level": "call",
+   "source": "https://www.centrawellness.org/about/",
+   "level": "confirmed",
    "help": 1,
-   "notes": "Phone read as 'Info & 24-Hour Crisis Hotline 877-398-2013'. Address is the administration building; clinics are at 2198 US-31 S, Manistee and 6051 Frankfort Hwy, Benzonia. Counties: the site does not state a service area sentence; board members are 'appointed ... by the Boards of Commissioners of Manistee and Benzie Counties' and offices are in both. Level call because the service area is inferred."
+   "notes": "Phone read on https://www.centrawellness.org/contact as 'Info & 24-Hour Crisis Hotline 877-398-2013'. Counties read in text on the About page: 'the publicly funded Community Mental Health Service Provider for Manistee and Benzie Counties'. Address is the administration building; clinics are at 2198 US-31 S, Manistee and 6051 Frankfort Hwy, Benzonia."
   },
   {
    "name": "Community Mental Health Authority of Clinton, Eaton and Ingham Counties",
@@ -342,14 +322,14 @@
    "phone_label": "Crisis and support line",
    "website": "https://dwihn.org/",
    "offer": "Local public mental health agency for Wayne County. A person can call the 24-hour crisis line for urgent help or ask how to start services.",
-   "cost": "Crisis services are free to all Wayne County residents regardless of insurance, per the site",
+   "cost": "Free. Crisis services are free to all Wayne County residents regardless of insurance status, per the site",
    "eligibility": "",
    "languages": "",
    "hours": "24/7",
    "source": "https://dwihn.org/crisis-help",
    "level": "confirmed",
    "help": 1,
-   "notes": "Home page: 'Crisis & Support Line 1-800-241-4949'; Mobile Crisis 844-462-7474. The 707 W. Milwaukee address is the DWIHN Care Center (walk-in, adults and children); headquarters is 8726 Woodward Ave, Detroit 48202 (313-833-2500). Research list showed (313) 344-9099, which was not on the pages read. The site says it serves 'Wayne County'."
+   "notes": "Home page: 'Crisis & Support Line 1-800-241-4949'; Mobile Crisis 844-462-7474. The 707 W. Milwaukee address is the DWIHN Care Center (walk-in, adults and children); headquarters is 8726 Woodward Ave, Detroit 48202 (313-833-2500). Research list showed (313) 344-9099, which was not on the pages read. The site says it serves 'Wayne County'. Re-read 2026-12-08: 1-800-241-4949 confirmed on home and crisis-help pages; 707 W. Milwaukee is the DWIHN Care Center on the crisis-help page."
   },
   {
    "name": "Genesee Health System",
@@ -358,7 +338,7 @@
     "Genesee"
    ],
    "statewide": false,
-   "office_only": true,
+   "office_only": false,
    "address": "1040 W. Bristol Road, Flint, MI 48507",
    "phone": "(810) 257-3740",
    "phone_label": "24-hour crisis line",
@@ -367,11 +347,11 @@
    "cost": "",
    "eligibility": "",
    "languages": "",
-   "hours": "Crisis line 24/7. Walk-in intake Monday to Friday 8:00 AM to 2:30 PM",
+   "hours": "Crisis line 24/7. Walk-in hours Monday to Friday 8 am to 5 pm",
    "source": "https://genhs.org/how-to-get-started/",
-   "level": "call",
+   "level": "confirmed",
    "help": 1,
-   "notes": "Pages read: 'Crisis (810) 257-3740' (24/7 numbers); main line / customer services (810) 257-3705, toll-free (866) 211-5455; Behavioral Health Urgent Care (810) 496-5500, 24/7. Counties set from the Flint office address (genhs.org footer and how-to-get-started page); the site mentions 'locations throughout Genesee County' but gives no service area statement. Level call for that reason."
+   "notes": "Pages read 2026-12-08: 'Crisis (810) 257-3740' (24/7 numbers); main line (810) 257-3705; Behavioral Health Urgent Care (810) 496-5500, 24/7. Walk-in hours now read as 8 am to 5 pm Monday to Friday (earlier note said to 2:30 PM). Home page genhs.org: 'the primary Genesee County public service provider', used as the service area. Address 1040 W. Bristol Road, Flint on how-to-get-started page."
   },
   {
    "name": "Gogebic Community Mental Health Authority",
@@ -393,7 +373,7 @@
    "source": "https://www.gccmh.org/",
    "level": "confirmed",
    "help": 1,
-   "notes": "Home page: 'In an emergency, contact us at 1-800-348-0032, 24 hours a day, 7 days a week.' To request services call 833-906-5437 (Access). Admin (906) 229-6100, outpatient (906) 229-6120. Research list had (906) 229-6121, not found on the site. Eligibility wording from the home page."
+   "notes": "Home page: 'In an emergency, contact us at 1-800-348-0032, 24 hours a day, 7 days a week.' To request services call 833-906-5437 (Access). Admin (906) 229-6100, outpatient (906) 229-6120. Research list had (906) 229-6121, not found on the site. Eligibility wording from the home page. Re-read 2026-12-08: 1-800-348-0032 and Access 833-906-5437 confirmed on home page."
   },
   {
    "name": "Gratiot Integrated Health Network",
@@ -437,7 +417,7 @@
    "source": "https://healthwest.net/",
    "level": "confirmed",
    "help": 1,
-   "notes": "Home page: '24-Hour Help Warm Line: 231-722-HELP (4357)'; non-English help line 833-701-0642; general 231-724-1111. Site says 'We Proudly Serve All Muskegon County Residents'. Research list had 231-724-1104, not found on the pages read."
+   "notes": "Home page: '24-Hour Help Warm Line: 231-722-HELP (4357)'; non-English help line 833-701-0642; general 231-724-1111. Site says 'We Proudly Serve All Muskegon County Residents'. Research list had 231-724-1104, not found on the pages read. Re-read 2026-12-08: page prints 231-722-HELP (4357) = 231-722-4357."
   },
   {
    "name": "Hiawatha Behavioral Health",
@@ -501,11 +481,11 @@
    "cost": "",
    "eligibility": "",
    "languages": "",
-   "hours": "Behavioral Health Urgent Care & Access Center open 24/7",
+   "hours": "Emergency services 24 hours a day, 7 days a week. Same-day access Monday to Friday, Saturday 9 am to 2 pm",
    "source": "https://iskzoo.org/contact/",
    "level": "call",
    "help": 1,
-   "notes": "Home page: '24-HOUR CRISIS HOTLINE or NON-EMERGENCY CLINICAL SERVICES: 269.373.6000'; toll-free (888) 373-6200. Address is the 24/7 Urgent Care & Access Center (all ages welcome); administration is 610 S. Burdick St., Kalamazoo 49007. The site gives no general service area statement (only Kalamazoo County for veteran navigator services), so counties come from the office address. Level call for that reason."
+   "notes": "Contact page read in browser 2026-12-08: '24-HOUR ACCESS CENTER LINE ... (269) 373-6000 or (888) 373-6200'; Behavioral Health Urgent Care & Access Center, 440 W. Kalamazoo Ave., open every day 24 hours. Site gives no general service area statement, so counties come from the office address. Level call for that reason."
   },
   {
    "name": "Lapeer County Community Mental Health",
@@ -517,17 +497,17 @@
    "office_only": false,
    "address": "1570 Suncrest Drive, Lapeer, MI 48446",
    "phone": "(810) 667-0500",
-   "phone_label": "Main line",
+   "phone_label": "Main line and 24-hour emergency line",
    "website": "https://www.lapeercmh.org/",
    "offer": "Local public mental health agency for Lapeer County. A person can call the 24-hour crisis line for urgent help or ask how to start services.",
    "cost": "",
    "eligibility": "",
    "languages": "",
-   "hours": "Access Services Line 24 hours a day, 7 days a week, per the programs page",
-   "source": "https://www.lapeercmh.org/programs-services/servicesforadults/",
+   "hours": "Emergency line 24 hours a day, 7 days a week",
+   "source": "https://www.lapeercmh.org/",
    "level": "confirmed",
    "help": 1,
-   "notes": "Site header: 'LCCMH Phone Number: (810) 667-0500; Region 10 PIHP Phone Number: (888) 225-4447'. Programs page: Access Services Line 1-888-225-4447, 24 hours a day, 7 days a week; but the adult services page prints '(800) 225-4447'. Pages disagree on the toll-free number, so the consistent local main line is used. Services page: 'Lapeer County residents may contact the ACCESS Line'. Address read in page footer."
+   "notes": "Home page: 'In an emergency, contact us at (810) 667-0500 anytime, 24 hours a day, 7 days a week'; request services (810) 667-0500. Region 10 PIHP number (888) 225-4447 appears in the header; the programs pages disagree on its toll-free form, so it is not used. Services page: 'Lapeer County residents may contact the ACCESS Line'. Address 1570 Suncrest Drive read on the home page."
   },
   {
    "name": "Lenawee Community Mental Health Authority",
@@ -541,7 +521,7 @@
    "phone": "517-263-8905",
    "phone_label": "Crisis and access line",
    "website": "https://www.lcmha.org/",
-   "offer": "Local public mental health agency for Lenawee County. A person can call the 24-hour crisis line for urgent help or ask how to start services.",
+   "offer": "Local public mental health agency for Lenawee County. A person can call the crisis and access line for urgent help or ask how to start services.",
    "cost": "",
    "eligibility": "",
    "languages": "",
@@ -563,7 +543,7 @@
    "phone": "(866) 512-4357",
    "phone_label": "Crisis helpline",
    "website": "https://miottawa.org/cmh/",
-   "offer": "Local public mental health agency for Ottawa County. A person can call the 24-hour crisis line for urgent help or ask how to start services.",
+   "offer": "Local public mental health agency for Ottawa County. A person can call the crisis helpline for urgent help or ask how to start services.",
    "cost": "",
    "eligibility": "Eligible Medicaid recipients and uninsured residents of Ottawa County",
    "languages": "",
@@ -582,8 +562,14 @@
   },
   {
    "name": "Amala Hopeline",
-   "reason": "Official page found at mas-ssf.org (MAS Social Services Foundation, California-founded): Amala Youth Hopeline, 855-95-AMALA (26252), 6 PM to 10 PM Mon, Wed, Fri, Sat, Sun, free peer support by volunteers aged 18 to 30 for Muslim youth. The page states no service area, no address and no Michigan or U.S. coverage, so counties cannot be set. Borderline: orchestrator may reinstate as a national line if it accepts a toll-free number with no stated area.",
+   "reason": "Official page found at mas-ssf.org (MAS Social Services Foundation, California-founded): Amala Youth Hopeline, 855-95-AMALA (26252), 6 PM to 10 PM Mon, Wed, Fri, Sat, Sun, free peer support by volunteers aged 18 to 30 for Muslim youth. The page states no service area, no address and no Michigan or U.S. coverage, so counties cannot be set. Re-checked 2026-12-08: the page (a 2018 post) says 'fellow Muslim American youth' and volunteers must 'live in the United States', but never says the line is nationwide or open to callers in every state, and hours are from the 2018 post. amalahopeline.com could not be read. Left dropped; orchestrator may reinstate as statewide, help 3, level call.",
    "url": "https://mas-ssf.org/amala-youth-hopeline/"
+  },
+  {
+   "name": "Michigan Crisis and Access Line (MiCAL)",
+   "reason": "Merged into the 988 listing: mical.michigan.gov and the MDHHS page both say to call or text 988, so there is no separate number.",
+   "url": "https://mical.michigan.gov/s/"
   }
- ]
+ ],
+ "rechecked_on": "2026-12-08"
 }

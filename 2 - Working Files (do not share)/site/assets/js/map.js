@@ -31,7 +31,7 @@
     var paths = {};
     geo.counties.forEach(function (c) {
       var p = el("path", { d: c.d, class: "county", "data-county": c.n });
-      p.style.fill = "#26346f";
+      p.style.fill = "#233071";
       paths[c.n] = p;
       gCounties.appendChild(p);
     });

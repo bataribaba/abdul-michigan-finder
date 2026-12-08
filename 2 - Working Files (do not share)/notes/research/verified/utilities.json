@@ -62,7 +62,7 @@
       "source": "https://www.michigan.gov/mpsc/consumer/energy-assistance/2026-meap-grant-program-fact-sheets",
       "level": "confirmed",
       "help": 2,
-      "notes": "Counties are the service area listed on the 2026 MEAP fact sheet (MDHHS Bureau of Community Action and Economic Opportunity, MPSC site). The fact sheet gives no phone and names no agency; it links a map to find the Community Action Agency for your area. Phone is empty on purpose."
+      "notes": "Counties are the service area listed on the 2026 MEAP fact sheet (MDHHS Bureau of Community Action and Economic Opportunity, MPSC site). The fact sheet gives no phone and names no agency; it links a map to find the Community Action Agency for your area. Phone is empty on purpose. Recheck 2026-12-08: 18 counties match the BCAEO fact sheet service area exactly."
     },
     {
       "name": "Society of St. Vincent de Paul of the Archdiocese of Detroit, Energy Assistance",
@@ -82,7 +82,7 @@
       "source": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/meap/2026/PSC-26-03-MEAP-FACT-SHEET-SVDP.pdf",
       "level": "confirmed",
       "help": 1,
-      "notes": "2026 MEAP fact sheet states service area 'State of Michigan' and gives the Energy Assistance Info Line. The organisation's own page says applications open for a limited number each Monday at 9 a.m. and take about 2 weeks to process. The office line on the contact page is 313-393-2930 and the toll-free line is 1-877-788-4623; the info line on the fact sheet was chosen as the service-specific number. Address is the central office from the contact page."
+      "notes": "2026 MEAP fact sheet states service area 'State of Michigan' and gives the Energy Assistance Info Line. The organisation's own page says applications open for a limited number each Monday at 9 a.m. and take about 2 weeks to process. The office line on the contact page is 313-393-2930 and the toll-free line is 1-877-788-4623; the info line on the fact sheet was chosen as the service-specific number. Address is the central office from the contact page. Recheck 2026-12-08: fact sheet read again; service area is stated as \"State of Michigan\", so statewide true is kept."
     },
     {
       "name": "Superior Watershed Partnership, Energy Office",
@@ -147,7 +147,7 @@
       "source": "https://www.michigan.gov/mpsc/consumer/energy-assistance/2026-meap-grant-program-fact-sheets",
       "level": "call",
       "help": 1,
-      "notes": "Source is the 2026 MEAP fact sheet for The Salvation Army (PSC-26-06): service area Statewide, call center 616-929-1640 primary and 855-929-1640 toll free. The Salvation Army's own page (salarmy.us/energy) is a generic location finder and does not describe the program, so level is call."
+      "notes": "Source is the 2026 MEAP fact sheet for The Salvation Army (PSC-26-06): service area Statewide, call center 616-929-1640 primary and 855-929-1640 toll free. The Salvation Army's own page (salarmy.us/energy) is a generic location finder and does not describe the program, so level is call. Recheck 2026-12-08: fact sheet read again; service area is stated as \"Statewide\", so statewide true is kept."
     },
     {
       "name": "TrueNorth Community Services, emPower",
@@ -167,7 +167,7 @@
       "source": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/meap/2026/PSC-26-07-MEAP-FACT-SHEET-TN/PSC-26-07-MEAP-FACT-SHEET-TN.pdf",
       "level": "call",
       "help": 1,
-      "notes": "Source is the 2026 MEAP fact sheet (PSC-26-07): service area 'State of Michigan', phone and Fremont address. helpforheat.com and tnempower.org load only a page title without readable text, so the organisation's own site could not be read and level is call."
+      "notes": "Source is the 2026 MEAP fact sheet (PSC-26-07): service area 'State of Michigan', phone and Fremont address. helpforheat.com and tnempower.org load only a page title without readable text, so the organisation's own site could not be read and level is call. Recheck 2026-12-08: fact sheet read again; service area is stated as \"State of Michigan\", so statewide true is kept."
     },
     {
       "name": "United Way of South Central Michigan, Energy Help",
@@ -187,7 +187,7 @@
       "source": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/meap/2026/PSC-26-09-MEAP-Fact-Sheet-UWSCMI.pdf",
       "level": "call",
       "help": 1,
-      "notes": "Source is the 2026 MEAP fact sheet (PSC-26-09): service area 'State of Michigan', phone 517-741-0202 for questions or a phone application. The fact sheet says space is limited and enrollment began October 1 and ends as soon as spots are filled. uweneryghelp.org did not respond, so current intake was not confirmed and level is call."
+      "notes": "Source is the 2026 MEAP fact sheet (PSC-26-09): service area 'State of Michigan', phone 517-741-0202 for questions or a phone application. The fact sheet says space is limited and enrollment began October 1 and ends as soon as spots are filled. uweneryghelp.org did not respond, so current intake was not confirmed and level is call. Recheck 2026-12-08: fact sheet read again; service area is stated as \"State of Michigan\", so statewide true is kept."
     },
     {
       "name": "State Emergency Relief (SER) for energy, MDHHS",
@@ -250,46 +250,6 @@
       "notes": "State program open to low-income Michigan homeowners and renters. Operators are shown on an interactive map (michigan.gov/mdhhs/assistance-programs/emergency-relief/home-services/weatherization/state-map-of-weatherization-operators) that does not show in the page text, so no operator names or phones are recorded; phone is empty on purpose."
     },
     {
-      "name": "DTE Energy, help paying your bill",
-      "sub": "Utility bill help",
-      "counties": [],
-      "statewide": false,
-      "office_only": false,
-      "address": "",
-      "phone": "800-477-4747",
-      "phone_label": "Customer line",
-      "website": "https://www.dteenergy.com/us/en/business/billing-and-payments/energy-assistance/general-assistance.html",
-      "offer": "For DTE customers behind on a bill: call to set up a payment plan before disconnection. The page also describes the Winter Protection Plan and medical emergency and critical care shutoff protection.",
-      "cost": "",
-      "eligibility": "",
-      "languages": "",
-      "hours": "",
-      "source": "https://www.dteenergy.com/us/en/business/billing-and-payments/energy-assistance/general-assistance.html",
-      "level": "call",
-      "help": 2,
-      "notes": "Phone confirmed on the page. The page does not state a county service area, so counties is empty and level is call. Winter Protection Plan runs November 1 through March 31 for income-qualified customers and seniors 65 and up. DTE must verify the income of everyone in the household for any assistance program."
-    },
-    {
-      "name": "Consumers Energy, payment plans and assistance",
-      "sub": "Utility bill help",
-      "counties": [],
-      "statewide": false,
-      "office_only": false,
-      "address": "",
-      "phone": "800-477-5050",
-      "phone_label": "Customer line",
-      "website": "https://www.consumersenergy.com/assistance",
-      "offer": "For Consumers Energy customers: payment arrangements, payment holds, the CARE affordable payment plan, help for disconnected service and shutoff protection forms. Several programs list their own rules.",
-      "cost": "",
-      "eligibility": "",
-      "languages": "",
-      "hours": "",
-      "source": "https://www.consumersenergy.com/assistance",
-      "level": "call",
-      "help": 2,
-      "notes": "Phone 800-477-5050 read on the page for enrolling in programs and shutoff help. The page does not state a county service area, so counties is empty and level is call. CARE enrollment runs from Oct. 1 until funds last; payment arrangements are open year round (as stated)."
-    },
-    {
       "name": "Wayne Metro Community Action Agency, Water Residential Assistance Program (WRAP)",
       "sub": "Water bill help",
       "counties": [
@@ -339,7 +299,9 @@
     {
       "name": "Genesee County Community Action Resource Department, Water Residential Assistance Program (WRAP), City of Flint",
       "sub": "Water bill help",
-      "counties": [],
+      "counties": [
+        "Genesee"
+      ],
       "statewide": false,
       "office_only": false,
       "address": "",
@@ -348,13 +310,13 @@
       "website": "https://glwater.org/assistance",
       "offer": "Helps low-income households in the City of Flint with past-due water and sewer balances and ongoing bill help for up to two years. Also covers conservation help and minor plumbing repairs.",
       "cost": "",
-      "eligibility": "Income at or below 200 percent of the federal poverty level, responsible for the water or sewer bill, and own or rent the home.",
+      "eligibility": "Income at or below 200 percent of the federal poverty level, responsible for the water or sewer bill, and own or rent the home. Open to residents of the City of Flint (WRAP Area 2).",
       "languages": "",
       "hours": "",
       "source": "https://glwater.org/assistance",
       "level": "call",
       "help": 2,
-      "notes": "GLWA page lists this contact for 'City of Flint (Area 2)', a city, not a county, so counties is empty and level is call. The agency's own page was not found, so the phone is from the GLWA page only."
+      "notes": "GLWA page lists this contact for 'City of Flint (Area 2)', a city, not a county, so counties is empty and level is call. The agency's own page was not found, so the phone is from the GLWA page only. Recheck 2026-12-08: glwater.org lists this contact only for the City of Flint (Area 2). Counties set to Genesee because Flint is in Genesee County; the agency's own page (gc4me.com GCCARD) returned 404 so a Genesee County wide service statement was not read. Level stays call."
     }
   ],
   "dropped": [
@@ -377,6 +339,17 @@
       "name": "Detroit Water and Sewerage Department, Lifeline H2O (Lifeline Plan)",
       "reason": "Page quote: 'Enrollment for Lifeline H2O is currently full.' It offers only a form to be notified when applications reopen, not a waitlist with current sign-up.",
       "url": "https://detroitmi.gov/departments/water-and-sewerage-department/dwsd-customer-service/dwsd-here-help-water-assistance-programs/lifeline-plan"
+    },
+    {
+      "name": "DTE Energy, help paying your bill",
+      "reason": "Payment-plan page, not aid; page text states no service territory or counties, so it cannot be placed on a county map.",
+      "url": "https://www.dteenergy.com/us/en/business/billing-and-payments/energy-assistance/general-assistance.html"
+    },
+    {
+      "name": "Consumers Energy, payment plans and assistance",
+      "reason": "Payment-plan page, not aid; page text states no service territory or counties, so it cannot be placed on a county map.",
+      "url": "https://www.consumersenergy.com/assistance"
     }
-  ]
+  ],
+  "rechecked_on": "2026-12-08"
 }

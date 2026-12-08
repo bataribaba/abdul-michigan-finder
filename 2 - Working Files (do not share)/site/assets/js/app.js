@@ -115,7 +115,7 @@
   }
 
   /* ---------- map ---------- */
-  var SCALE = ["#1c2763", "#2539a3", "#1d4dc7", "#3f78e8", "#8fb0ff", "#d6f3ff"];
+  var SCALE = ["#233071", "#2539a3", "#1d4dc7", "#406bbf", "#d6f3ff", "#fcf4ed"];
   var BINS = [0, 1, 3, 5, 8, 12]; // lower bounds
   function binColor(n) { var i = 0; for (var k = 0; k < BINS.length; k++) if (n >= BINS[k]) i = k; return SCALE[i]; }
   var map = window.MHFMap.create($("#map"), G, {

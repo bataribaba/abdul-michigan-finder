@@ -2,6 +2,7 @@
 window.MHF_I18N = {
   en: {
     skip: "Skip to the directory",
+    skip_main: "Skip to the main content",
     notice: "Concept built by Shayan Faraz as a volunteer sample. Not affiliated with or endorsed by Abdul for U.S. Senate.",
     tool_name: "Michigan Help Finder",
     nav_find: "Find help",
@@ -62,7 +63,7 @@ window.MHF_I18N = {
     footer_tool_text: "A free list of places in Michigan that offer help, each checked on the organization's own website. Listings are not endorsements or referrals.",
     footer_pages: "Pages",
     footer_contact: "Questions or suggestions",
-    footer_contact_text: "To correct or remove a listing, contact the person who built this tool.",
+    footer_contact_text: "To correct or remove a listing, email the person who built this tool.",
     privacy: "Privacy Policy",
     terms: "Terms of Use",
     updated_label: "Last updated",

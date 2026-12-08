@@ -105,7 +105,7 @@
       "source": "https://www.fbem.org/who-we-are/service-area/",
       "level": "call",
       "help": 1,
-      "notes": "No page lists the 22 counties in text; the service-area page and find-food page state only '22 counties'. Counties were read by the verifier from the colored counties on the 'Service Map 2023' image on the service-area page: 6 North, 6 North Central, 4 Central, 5 Thumb and Genesee, 22 in all, which matches the stated count. Level set to call for that reason. Address is the office on the page footer, not a distribution site."
+      "notes": "No page lists the 22 counties in text; the service-area page and find-food page state only '22 counties'. Counties were read by the verifier from the colored counties on the 'Service Map 2023' image on the service-area page: 6 North, 6 North Central, 4 Central, 5 Thumb and Genesee, 22 in all, which matches the stated count. Level set to call for that reason. Address is the office on the page footer, not a distribution site. Recheck 2026-12-08: county names still not in page text; stays call."
     },
     {
       "name": "Gleaners Community Food Bank of Southeastern Michigan",
@@ -389,8 +389,8 @@
       "statewide": true,
       "office_only": false,
       "address": "",
-      "phone": "1-800-803-7174",
-      "phone_label": "MI Options Call Center",
+      "phone": "",
+      "phone_label": "",
       "website": "https://www.michigan.gov/mdhhs/assistance-programs/other-help/food/home-delivered-meals",
       "offer": "Delivers meals to older adults who are homebound or at high nutritional risk. Service can begin within a few days of applying through your local Area Agency on Aging.",
       "cost": "No cost for meals; participants may contribute to the cost (as stated)",
@@ -400,7 +400,7 @@
       "source": "https://www.michigan.gov/mdhhs/assistance-programs/other-help/food/home-delivered-meals",
       "level": "confirmed",
       "help": 2,
-      "notes": "State program run through the 16 Area Agencies on Aging. The phone is the MI Options Call Center, read on the MDHHS aging services page (michigan.gov/mdhhs/adult-child-serv/adults-and-seniors/acls/long-term-services-and-supports/programs-and-services/aging-services), which connects callers with services such as home-delivered meals. The meals page itself says to contact your local Area Agency on Aging."
+      "notes": "State program run through the 16 Area Agencies on Aging. The meals page says to contact your local Area Agency on Aging and gives no phone. Recheck 2026-12-08: phone 1-800-803-7174 removed. The MDHHS aging services page names it as the MI Options Call Center for aging services in general, not for meals, and the same number is used for Medicare help elsewhere."
     }
   ],
   "dropped": [
@@ -424,5 +424,6 @@
       "reason": "Association, not a direct service; its F.O.R. Helpline is listed separately.",
       "url": "https://www.fbcmich.org/"
     }
-  ]
+  ],
+  "rechecked_on": "2026-12-08"
 }
