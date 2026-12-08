@@ -115,7 +115,7 @@
   }
 
   /* ---------- map ---------- */
-  var SCALE = ["#233071", "#2539a3", "#1d4dc7", "#406bbf", "#d6f3ff", "#fcf4ed"];
+  var SCALE = ["#dfe1e2", "#d9e8f6", "#aacdec", "#73b3e7", "#2378c3", "#1a4480"];
   var BINS = [0, 1, 3, 5, 8, 12]; // lower bounds
   function binColor(n) { var i = 0; for (var k = 0; k < BINS.length; k++) if (n >= BINS[k]) i = k; return SCALE[i]; }
   var map = window.MHFMap.create($("#map"), G, {
@@ -150,15 +150,11 @@
       var n = state.county ? localCount(state.county, c.id) : D.listings.filter(function (l) { return l.cat === c.id; }).length;
       return { id: c.id, n: n };
     });
-    var max = Math.max.apply(null, rows.map(function (r) { return r.n; }).concat([1]));
     rows.forEach(function (r) {
       var li = make("li");
       var b = make("button"); b.type = "button";
       b.setAttribute("data-cat", r.id);
       b.setAttribute("aria-pressed", String(state.cat === r.id));
-      var fill = make("span", "bar-fill"); fill.style.width = "calc((100% - 52px) * " + (r.n / max).toFixed(4) + ")";
-      if (r.n === 0) fill.style.borderLeftColor = "transparent";
-      b.appendChild(fill);
       b.appendChild(make("span", "bar-label", catLabel(r.id)));
       b.appendChild(make("span", "bar-num ltr", String(r.n)));
       b.setAttribute("aria-label", catLabel(r.id) + ": " + r.n);
@@ -272,7 +268,7 @@
   buildCatButtons($("#chips"), "chip");
   buildCountySelects();
   buildLegend();
-  paintMap(true);
+  paintMap(false);
   if (state.county) map.select(state.county);
 
   var timer;

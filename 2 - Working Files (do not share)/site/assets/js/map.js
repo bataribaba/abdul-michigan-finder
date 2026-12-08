@@ -31,7 +31,7 @@
     var paths = {};
     geo.counties.forEach(function (c) {
       var p = el("path", { d: c.d, class: "county", "data-county": c.n });
-      p.style.fill = "#233071";
+      p.style.fill = "#dfe1e2";
       paths[c.n] = p;
       gCounties.appendChild(p);
     });
@@ -62,11 +62,12 @@
     function applyView() {
       svg.setAttribute("viewBox", [view.x, view.y, view.w, view.h].join(" "));
       var k = view.w / W; // 1 = fully zoomed out
+      box.classList.toggle("zoomed", k < 0.98);
       cityNodes.forEach(function (c) {
         var show = c.rank === 1 || (c.rank === 2 && k < 0.6) || (c.rank === 3 && k < 0.3);
         c.g.style.display = show ? "" : "none";
         c.dot.setAttribute("r", 3.2 * k);
-        c.t.setAttribute("font-size", 13 * k);
+        c.t.setAttribute("font-size", 15 * k);
         c.t.setAttribute("x", +c.dot.getAttribute("cx") + 6 * k);
         c.t.setAttribute("y", +c.dot.getAttribute("cy") - 6 * k);
       });
@@ -75,8 +76,8 @@
     function clampView(v) {
       var w = Math.max(minW, Math.min(full.w, v.w));
       var h = w * (H / W);
-      var x = Math.max(full.x - w * 0.25, Math.min(full.x + full.w - w * 0.75, v.x));
-      var y = Math.max(full.y - h * 0.25, Math.min(full.y + full.h - h * 0.75, v.y));
+      var x = Math.max(full.x, Math.min(full.x + full.w - w, v.x));
+      var y = Math.max(full.y, Math.min(full.y + full.h - h, v.y));
       return { x: x, y: y, w: w, h: h };
     }
 
@@ -117,7 +118,7 @@
     function zoomToBox(b, ms) {
       var pad = 1.1;  // keep neighbouring counties in view for context
       var bw = (b[2] - b[0]), bh = (b[3] - b[1]);
-      var w = Math.max(minW * 4,Math.max(bw, bh * (W / H)) * (1 + pad * 2));
+      var w = Math.min(full.w, Math.max(W / 2.6, Math.max(bw, bh * (W / H)) * (1 + pad * 2)));
       var h = w * (H / W);
       var cx = (b[0] + b[2]) / 2, cy = (b[1] + b[3]) / 2;
       animateTo({ x: cx - w / 2, y: cy - h / 2, w: w, h: h }, ms);
@@ -162,7 +163,7 @@
         var dx = (e.clientX - drag.x) / r.width * view.w;
         var dy = (e.clientY - drag.y) / r.height * view.h;
         moved = Math.max(moved, Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y));
-        if (moved > 4) {
+        if (moved > 4 && view.w < full.w * 0.98) {
           svg.classList.add("dragging");
           view = clampView({ x: drag.vx - dx, y: drag.vy - dy, w: view.w, h: view.h });
           applyView();
@@ -194,6 +195,7 @@
     svg.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") hideTip(); });
 
     svg.addEventListener("wheel", function (e) {
+      if (!e.ctrlKey && !e.metaKey) return;
       e.preventDefault();
       var p = toSvg(e.clientX, e.clientY);
       zoomAt(p.x, p.y, e.deltaY < 0 ? 1.35 : 1 / 1.35, 160);
